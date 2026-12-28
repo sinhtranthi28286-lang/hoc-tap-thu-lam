@@ -8,7 +8,7 @@
 html.to{font-size:19px}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.55 "Be Vietnam Pro","Segoe UI",Roboto,Arial,sans-serif;overflow-x:clip}
-h1,h2,h3,p{margin:0}h1,h2,h3{color:var(--tit)}h1{font-size:clamp(2rem,5vw,3.1rem);line-height:1.32;font-weight:800;text-wrap:balance}
+h1,h2,h3,p{margin:0}h1,h2,h3{color:var(--tit)}h1{font-size:clamp(2rem,5vw,3.1rem);line-height:1.48;font-weight:800;text-wrap:balance}
 h2{font-size:clamp(1.45rem,3vw,2rem);line-height:1.2;font-weight:800}h3{font-size:1.08rem;line-height:1.4;font-weight:700}
 button,input{font:inherit;color:inherit}button{cursor:pointer}a{color:var(--link)}
 :focus-visible{outline:3px solid var(--gold);outline-offset:2px;box-shadow:0 0 0 2px var(--deep)}
@@ -52,7 +52,7 @@ input[type=search]{width:100%;min-height:50px;border:2px solid var(--line);borde
 .res{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr) auto;gap:12px;align-items:center;padding:10px 0;border-top:1px solid var(--line)}.res .bar{grid-column:auto;margin:0}
 .warn{background:var(--pale);border-radius:12px;padding:14px 16px;margin-top:16px}
 footer{background:var(--deep);color:#ffe9d8;font-size:.9rem}footer .in{padding-block:26px}footer p{max-width:80ch}footer p+p{margin-top:8px}
-@media(max-width:760px){.hero .in,.topics{grid-template-columns:minmax(0,1fr)}header .in{gap:0 12px;flex-wrap:nowrap}header a.home{text-wrap:balance;font-size:1rem;line-height:1.3}#co{flex:none}nav{order:3;width:calc(100% + 20px)}.res{grid-template-columns:minmax(0,1fr) auto}.res .bar{grid-row:2;grid-column:1/-1}}
+@media(max-width:760px){.hero .in,.topics{grid-template-columns:minmax(0,1fr)}header .in{gap:0 12px;flex-wrap:nowrap}header a.home{text-wrap:balance;font-size:1rem;line-height:1.5}#co{flex:none}nav{order:3;width:calc(100% + 20px)}.res{grid-template-columns:minmax(0,1fr) auto}.res .bar{grid-row:2;grid-column:1/-1}}
 .back{display:inline-block;padding:10px 0;font-size:.93rem}
 .courses{margin-top:18px}.courses a{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 20px;text-decoration:none;color:var(--ink);border-top:1px solid var(--line);padding:22px 4px}
 .courses a:hover h3{color:var(--link)}.courses h3{font-size:1.25rem}.courses .n{font-weight:700;color:var(--link)}.courses .bar{grid-column:1/-1}
@@ -60,7 +60,7 @@ footer{background:var(--deep);color:#ffe9d8;font-size:.9rem}footer .in{padding-b
 .lesson{max-width:70ch}.lesson p{margin-top:14px}.lesson ul{margin:14px 0 0;padding-left:1.2em}.lesson li{margin-top:8px}
 @media(max-width:760px){header .in{gap:12px}}
 ol{padding-left:1.3em}ol>li{margin-top:26px}ol>li>p{margin-top:6px}.err{color:var(--no)}input[type=file]{margin-top:12px;max-width:100%}</style></head><body>
-<header><div class="in"><a class="home" href="./">HỌC TẬP SỐ ĐẢNG VIÊN THƯ LÂM</a></div></header>
+<header><div class="in"><a class="home" href="./">HỌC&nbsp;TẬP&nbsp;SỐ ĐẢNG&nbsp;VIÊN&nbsp;THƯ&nbsp;LÂM</a></div></header>
 <main class="in" style="padding-block:36px 60px;max-width:860px"><h1>Soạn chuyên đề</h1><p style="margin-top:12px">Trang này đọc tệp Excel ngay trên máy của người soạn, không gửi tệp đi đâu. Người học chỉ thấy nội dung mới sau khi hai tệp ở bước 3 được đưa lên trang web.</p>
 <ol><li><h3>Lấy tệp Excel</h3><p>Chuyên đề mới thì tải mẫu trống. Muốn sửa chuyên đề đang có thì tải nội dung của chuyên đề đó.</p><div class="row"><button class="b" id="mau" type="button">Tải mẫu trống</button><span id="cu" style="display:contents"></span></div></li>
 <li><h3>Điền xong, chọn tệp Excel để kiểm tra</h3><input type="file" id="tep" accept=".xlsx"><div id="kt" role="status"></div></li>
@@ -99,4 +99,12 @@ $('#tep').onchange=async e=>{const f=e.target.files[0];if(!f)return;await sanDM;
 $('#t1').onclick=()=>tai(kqua.id+'.json',JSON.stringify(kqua,null,1));
 $('#t2').onclick=()=>{const m={id:kqua.id,ten:kqua.ten,mota:kqua.mota,doituong:kqua.doituong,capnhat:kqua.capnhat,soCau:kqua.cau.length,soBai:kqua.bai.length},d=[...DM],i=d.findIndex(x=>x.id===m.id);if(i<0)d.unshift(m);else d[i]=m;tai('danh-muc.json',JSON.stringify(d,null,1))};
 }
-</script></body></html>
+</script><script>
+/* Trình duyệt giữ bản lưu khoảng 10 phút. Khi mở trang, hỏi máy chủ xem có bản mới không; có thì tải lại một lần. */
+(async()=>{if(!/^http/.test(location.protocol))return;
+try{const k='tai-lai',u=location.pathname+location.search,lay=async c=>{const r=await fetch(u,{cache:c});if(!r.ok)throw 0;return r.text()};
+const cu=await lay('force-cache'),moi=await lay('no-cache');
+if(cu===moi)sessionStorage.removeItem(k);
+else if(!sessionStorage.getItem(k)){sessionStorage.setItem(k,1);location.reload()}}catch{}})();
+</script>
+</body></html>

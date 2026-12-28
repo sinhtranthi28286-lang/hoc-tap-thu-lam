@@ -24,7 +24,7 @@
 html.to{font-size:19px}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.55 "Be Vietnam Pro","Segoe UI",Roboto,Arial,sans-serif;overflow-x:clip}
-h1,h2,h3,p{margin:0}h1,h2,h3{color:var(--tit)}h1{font-size:clamp(2rem,5vw,3.1rem);line-height:1.32;font-weight:800;text-wrap:balance}
+h1,h2,h3,p{margin:0}h1,h2,h3{color:var(--tit)}h1{font-size:clamp(2rem,5vw,3.1rem);line-height:1.48;font-weight:800;text-wrap:balance}
 h2{font-size:clamp(1.45rem,3vw,2rem);line-height:1.2;font-weight:800}h3{font-size:1.08rem;line-height:1.4;font-weight:700}
 button,input{font:inherit;color:inherit}button{cursor:pointer}a{color:var(--link)}
 :focus-visible{outline:3px solid var(--gold);outline-offset:2px;box-shadow:0 0 0 2px var(--deep)}
@@ -68,7 +68,7 @@ input[type=search]{width:100%;min-height:50px;border:2px solid var(--line);borde
 .res{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr) auto;gap:12px;align-items:center;padding:10px 0;border-top:1px solid var(--line)}.res .bar{grid-column:auto;margin:0}
 .warn{background:var(--pale);border-radius:12px;padding:14px 16px;margin-top:16px}
 footer{background:var(--deep);color:#ffe9d8;font-size:.9rem}footer .in{padding-block:26px}footer p{max-width:80ch}footer p+p{margin-top:8px}
-@media(max-width:760px){.hero .in,.topics{grid-template-columns:minmax(0,1fr)}header .in{gap:0 12px;flex-wrap:nowrap}header a.home{text-wrap:balance;font-size:1rem;line-height:1.3}#co{flex:none}nav{order:3;width:calc(100% + 20px)}.res{grid-template-columns:minmax(0,1fr) auto}.res .bar{grid-row:2;grid-column:1/-1}}
+@media(max-width:760px){.hero .in,.topics{grid-template-columns:minmax(0,1fr)}header .in{gap:0 12px;flex-wrap:nowrap}header a.home{text-wrap:balance;font-size:1rem;line-height:1.5}#co{flex:none}nav{order:3;width:calc(100% + 20px)}.res{grid-template-columns:minmax(0,1fr) auto}.res .bar{grid-row:2;grid-column:1/-1}}
 .back{display:inline-block;padding:10px 0;font-size:.93rem}
 .courses{margin-top:18px}.courses a{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 20px;text-decoration:none;color:var(--ink);border-top:1px solid var(--line);padding:22px 4px}
 .courses a:hover h3{color:var(--link)}.courses h3{font-size:1.25rem}.courses .n{font-weight:700;color:var(--link)}.courses .bar{grid-column:1/-1}
@@ -78,7 +78,7 @@ footer{background:var(--deep);color:#ffe9d8;font-size:.9rem}footer .in{padding-b
 </style>
 </head>
 <body>
-<header><div class="in"><a class="home" href="#trang-chu">HỌC TẬP SỐ ĐẢNG VIÊN THƯ LÂM</a><button id="co" type="button" aria-pressed="false">Chữ to</button></div></header>
+<header><div class="in"><a class="home" href="#trang-chu">HỌC&nbsp;TẬP&nbsp;SỐ ĐẢNG&nbsp;VIÊN&nbsp;THƯ&nbsp;LÂM</a><button id="co" type="button" aria-pressed="false">Chữ to</button></div></header>
 <main id="app"><section class="pad"><div class="in"><p>Đang tải nội dung.</p></div></section></main>
 <footer><div class="in"><p>Bản thử nghiệm phục vụ tự học, chưa qua thẩm định của cơ quan có thẩm quyền. Khi giải quyết công việc phải đối chiếu văn bản gốc và hướng dẫn của cấp ủy cấp trên.</p><p>Kết quả học chỉ lưu trên thiết bị đang dùng, không gửi đi đâu.</p>
 <p id="bt" hidden></p>
@@ -170,6 +170,14 @@ addEventListener('hashchange',ve);
 lay('thong-tin').then(t=>{const a=[t.bienTap?'Biên tập: '+t.bienTap+'.':'',t.gopY?'Góp ý xin gửi về '+t.gopY+'.':''].filter(Boolean).join(' ');if(a){$('#bt').textContent=a;$('#bt').hidden=false}},()=>{});
 lay('danh-muc').then(d=>{DM=mang(d).filter(x=>/^[a-z0-9-]+$/.test(x.id))},()=>{}).then(()=>{if(DM.length)ve();else app.innerHTML='<section class="pad"><div class="in"><h1>Chưa tải được nội dung</h1><p style="margin-top:12px">Kiểm tra mạng rồi mở lại trang. Nếu đang mở tệp trực tiếp trên máy tính, cần đăng cả thư mục lên trang web thì nội dung mới hiện.</p></div></section>'});
 }
+</script>
+<script>
+/* Trình duyệt giữ bản lưu khoảng 10 phút. Khi mở trang, hỏi máy chủ xem có bản mới không; có thì tải lại một lần. */
+(async()=>{if(!/^http/.test(location.protocol))return;
+try{const k='tai-lai',u=location.pathname+location.search,lay=async c=>{const r=await fetch(u,{cache:c});if(!r.ok)throw 0;return r.text()};
+const cu=await lay('force-cache'),moi=await lay('no-cache');
+if(cu===moi)sessionStorage.removeItem(k);
+else if(!sessionStorage.getItem(k)){sessionStorage.setItem(k,1);location.reload()}}catch{}})();
 </script>
 </body>
 </html>

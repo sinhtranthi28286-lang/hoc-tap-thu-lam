@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Đảng viên số Thư Lâm</title>
+<title>HỌC TẬP SỐ ĐẢNG VIÊN THƯ LÂM</title>
 <meta name="claude:search" content="Phần mềm học tập trực tuyến cho đảng viên xã Thư Lâm, gồm nhiều chuyên đề. Mỗi chuyên đề có bài học ngắn, câu hỏi trắc nghiệm kèm giải thích, thi thử tính giờ, con số cần nhớ, tra cứu và văn bản nguồn. Tiêu đề xanh đậm, nền sáng, chữ lớn, dùng tốt trên điện thoại. Tên gọi khác: quiz, học trực tuyến, ngân hàng câu hỏi.">
 <!--web-->
 <meta name="description" content="Học theo chuyên đề, làm trắc nghiệm có giải thích và văn bản nguồn. Mở là học, không cần đăng nhập.">
-<meta property="og:title" content="Đảng viên số Thư Lâm">
+<meta property="og:title" content="HỌC TẬP SỐ ĐẢNG VIÊN THƯ LÂM">
 <meta property="og:description" content="Học theo chuyên đề, làm trắc nghiệm có giải thích. Mở là học, không cần đăng nhập.">
 <meta name="theme-color" content="#ffffff">
 <link rel="icon" href="icon-192.png">
@@ -68,7 +68,7 @@ input[type=search]{width:100%;min-height:50px;border:2px solid var(--line);borde
 .res{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr) auto;gap:12px;align-items:center;padding:10px 0;border-top:1px solid var(--line)}.res .bar{grid-column:auto;margin:0}
 .warn{background:var(--pale);border-radius:12px;padding:14px 16px;margin-top:16px}
 footer{background:var(--deep);color:#ffe9d8;font-size:.9rem}footer .in{padding-block:26px}footer p{max-width:80ch}footer p+p{margin-top:8px}
-@media(max-width:760px){.hero .in,.topics{grid-template-columns:minmax(0,1fr)}header .in{gap:0 12px}nav{order:3;width:calc(100% + 20px)}.res{grid-template-columns:minmax(0,1fr) auto}.res .bar{grid-row:2;grid-column:1/-1}}
+@media(max-width:760px){.hero .in,.topics{grid-template-columns:minmax(0,1fr)}header .in{gap:0 12px;flex-wrap:nowrap}header a.home{font-size:1rem;line-height:1.3}#co{flex:none}nav{order:3;width:calc(100% + 20px)}.res{grid-template-columns:minmax(0,1fr) auto}.res .bar{grid-row:2;grid-column:1/-1}}
 .back{display:inline-block;padding:10px 0;font-size:.93rem}
 .courses{margin-top:18px}.courses a{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 20px;text-decoration:none;color:var(--ink);border-top:1px solid var(--line);padding:22px 4px}
 .courses a:hover h3{color:var(--link)}.courses h3{font-size:1.25rem}.courses .n{font-weight:700;color:var(--link)}.courses .bar{grid-column:1/-1}
@@ -78,7 +78,7 @@ footer{background:var(--deep);color:#ffe9d8;font-size:.9rem}footer .in{padding-b
 </style>
 </head>
 <body>
-<header><div class="in"><a class="home" href="#trang-chu">Đảng viên số Thư Lâm</a><button id="co" type="button" aria-pressed="false">Chữ to</button></div></header>
+<header><div class="in"><a class="home" href="#trang-chu">HỌC TẬP SỐ ĐẢNG VIÊN THƯ LÂM</a><button id="co" type="button" aria-pressed="false">Chữ to</button></div></header>
 <main id="app"><section class="pad"><div class="in"><p>Đang tải nội dung.</p></div></section></main>
 <footer><div class="in"><p>Bản thử nghiệm phục vụ tự học, chưa qua thẩm định của cơ quan có thẩm quyền. Khi giải quyết công việc phải đối chiếu văn bản gốc và hướng dẫn của cấp ủy cấp trên.</p><p>Kết quả học chỉ lưu trên thiết bị đang dùng, không gửi đi đâu.</p>
 <p id="bt" hidden></p>
@@ -114,7 +114,7 @@ function hero(){const el=$('#hq');if(!el||!hq)return;el.innerHTML=`<p class="sma
  const n=$('#hn');if(n)n.onclick=()=>{const r=C.cau.filter(q=>kq()[q.id]===undefined&&q!==hq);hq=mix(r.length?r:C.cau)[0];ho=thuTu(hq);hc=null;hero()}}
 function dsCD(){const el=$('#cd');if(!el)return;el.innerHTML=DM.map(d=>{const g=Object.values(S.kq[d.id]||{}).filter(v=>v===1).length,n=d.soCau||0;return `<a href="#${esc(d.id)}"><h3>${esc(d.ten)}</h3><span class="n">${n?`${Math.min(g,n)}/${n} câu`:`${+d.soBai||0} bài`}</span><span>${esc(d.mota)}<br><span class="small">${esc([d.soBai?d.soBai+' bài học':'',d.soCau?d.soCau+' câu trắc nghiệm':'',d.capnhat?'cập nhật '+d.capnhat:''].filter(Boolean).join(', '))}</span></span>${n?`<span class="bar"><i style="width:${Math.min(100,g/n*100)}%"></i></span>`:''}</a>`}).join('')}
 async function trangChu(){C=null;const moi=DM.find(d=>d.soCau);if(moi)C=await mo(moi.id);
- app.innerHTML=`<div class="hero"><div class="in"><div><h1>Đảng&nbsp;viên&nbsp;số Thư&nbsp;Lâm</h1><p>Phần mềm học tập trực tuyến cho đảng viên xã Thư Lâm. Chọn chuyên đề, đọc bài ngắn rồi làm trắc nghiệm. Mỗi câu có giải thích và văn bản nguồn. Không cần cài đặt, không cần đăng nhập.</p><div class="row">${S.ses&&!S.ses.done&&DM.some(d=>d.id===S.ses.cd)?`<a class="b main" href="#${esc(S.ses.cd)}-lam-bai">Làm tiếp bài đang dở</a>`:''}<button class="b ${S.ses&&!S.ses.done?'':'main'}" id="xem" type="button">Chọn chuyên đề</button></div></div>${C&&C.cau.length?'<div class="card" id="hq"></div>':''}</div></div>
+ app.innerHTML=`<div class="hero"><div class="in"><div><h1>HỌC&nbsp;TẬP&nbsp;SỐ ĐẢNG&nbsp;VIÊN THƯ&nbsp;LÂM</h1><p>Phần mềm học tập trực tuyến cho đảng viên xã Thư Lâm. Chọn chuyên đề, đọc bài ngắn rồi làm trắc nghiệm. Mỗi câu có giải thích và văn bản nguồn. Không cần cài đặt, không cần đăng nhập.</p><div class="row">${S.ses&&!S.ses.done&&DM.some(d=>d.id===S.ses.cd)?`<a class="b main" href="#${esc(S.ses.cd)}-lam-bai">Làm tiếp bài đang dở</a>`:''}<button class="b ${S.ses&&!S.ses.done?'':'main'}" id="xem" type="button">Chọn chuyên đề</button></div></div>${C&&C.cau.length?'<div class="card" id="hq"></div>':''}</div></div>
 <section class="pad" id="ds"><div class="in"><h2>Chuyên đề</h2><div class="courses" id="cd"></div></div></section>`;
  $('#xem').onclick=()=>$('#ds').scrollIntoView();
  if(C&&C.cau.length){const d=new Date(),n=Math.floor(new Date(d.getFullYear(),d.getMonth(),d.getDate(),12)/864e5);hq=C.cau[(n*37)%C.cau.length];ho=thuTu(hq);hc=null;hero()}dsCD()}

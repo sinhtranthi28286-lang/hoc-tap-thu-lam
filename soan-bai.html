@@ -1,0 +1,102 @@
+<!DOCTYPE html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><title>Soạn chuyên đề</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap"><style>
+:root{color-scheme:light dark;
+--bg:light-dark(#fff,#1c0a0b);--ink:light-dark(#2a0f10,#fbeee4);--soft:light-dark(#6d4a48,#d3b3a8);
+--red:#9d1519;--deep:#6f0b10;--gold:#ffd166;--pale:light-dark(#fff1cf,#351315);--line:light-dark(#ead5c6,#54282a);
+--link:light-dark(#9d1519,#ffc94f);--ok:light-dark(#11663a,#8fe0b0);--okb:light-dark(#dff3e6,#12351f);--no:light-dark(#a3231c,#ffb0a5);--nob:light-dark(#fde6e2,#4a1716)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+html.to{font-size:19px}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.55 "Be Vietnam Pro","Segoe UI",Roboto,Arial,sans-serif;overflow-x:clip}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(2rem,5vw,3.1rem);line-height:1.12;font-weight:800;text-wrap:balance}
+h2{font-size:clamp(1.45rem,3vw,2rem);line-height:1.2;font-weight:800}h3{font-size:1.08rem;line-height:1.4;font-weight:700}
+button,input{font:inherit;color:inherit}button{cursor:pointer}a{color:var(--link)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px;box-shadow:0 0 0 2px var(--deep)}
+.in{max-width:1120px;margin:auto;padding-inline:max(16px,4vw)}
+header{background:var(--deep);color:#fff}
+header .in{display:flex;align-items:center;gap:6px 16px;flex-wrap:wrap;padding-block:8px}
+header a.home{font-weight:800;color:#fff;text-decoration:none;padding-block:10px;margin-right:auto}
+nav{display:flex;overflow-x:auto;scrollbar-width:none;margin-inline:-10px}
+nav a{flex:none;color:#fff;text-decoration:none;padding:11px 10px;font-size:.93rem}nav a[aria-current]{color:var(--gold);font-weight:700;box-shadow:inset 0 -3px var(--gold)}
+#co{background:none;border:1px solid #fff8;border-radius:8px;min-height:44px;padding:0 12px;color:#fff;font-size:.93rem}
+.hero{background:linear-gradient(160deg,#a8181b,#7d0d12);color:#fff}
+.hero .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,56px);align-items:center;padding-block:clamp(28px,5vw,60px)}
+.hero .in>div:first-child p{margin-top:14px;max-width:46ch;color:#ffe9d8}
+.row{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.b{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 20px;border-radius:10px;border:2px solid var(--link);background:none;color:var(--link);font-weight:700;text-decoration:none}
+.b.main{background:var(--red);border-color:var(--red);color:#fff}.b:disabled{opacity:.45;cursor:default}
+.hero .b{border-color:var(--gold);color:var(--gold)}.hero .b.main{background:var(--gold);color:#4c070a}
+.card{background:var(--bg);color:var(--ink);border-radius:18px;padding:clamp(18px,3vw,28px);box-shadow:0 18px 40px #3b030666}
+.small{font-size:.88rem;color:var(--soft)}
+section.pad{padding-block:clamp(30px,5vw,56px)}
+.card h3{margin-top:4px}
+.topics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 40px;margin-top:18px}
+.topics button{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 16px;text-align:left;background:none;border:0;border-top:1px solid var(--line);padding:18px 4px;width:100%}
+.topics button:hover h3{color:var(--link)}.topics .n{font-weight:700;color:var(--link);white-space:nowrap}
+.bar{grid-column:1/-1;height:8px;border-radius:9px;background:var(--pale);overflow:hidden;margin-top:6px}.bar i{display:block;height:100%;background:light-dark(#d99a1c,#ffc94f)}
+.band{background:var(--pale)}
+.opts{display:grid;gap:10px;margin-top:18px}
+.opts button{display:grid;grid-template-columns:28px minmax(0,1fr);gap:8px;text-align:left;border:2px solid var(--line);background:var(--bg);border-radius:12px;padding:12px 14px;min-height:52px}
+.opts button b{color:var(--link)}.opts button:not(:disabled):hover{border-color:var(--link)}.opts button:disabled{cursor:default}
+.opts .sel{border-color:var(--link);background:var(--pale)}
+.opts .ok{border-color:var(--ok);background:var(--okb)}.opts .no{border-color:var(--no);background:var(--nob)}
+.why{margin-top:16px;padding-top:14px;border-top:1px solid var(--line)}.why p+p{margin-top:8px}.why strong.ok{color:var(--ok)}.why strong.no{color:var(--no)}
+.quiz{max-width:780px;margin:auto}.top{display:flex;justify-content:space-between;gap:12px;align-items:center;margin-bottom:10px}
+.quiz h2{font-size:clamp(1.2rem,2.6vw,1.5rem);line-height:1.4;font-weight:700;margin-top:18px}
+.clock{font-variant-numeric:tabular-nums;font-weight:800;font-size:1.2rem}
+.nums{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:0 40px;margin-top:12px}
+.nums div{border-top:1px solid var(--line);padding:16px 0}.nums b{display:block;font-size:1.6rem;line-height:1.2;font-weight:800;color:var(--link)}
+.list>*{border-top:1px solid var(--line);padding:18px 0}.list p{margin-top:6px}
+input[type=search]{width:100%;min-height:50px;border:2px solid var(--line);border-radius:12px;background:var(--bg);padding:8px 16px;font-size:1rem;margin-top:16px}
+.score{font-size:clamp(3.4rem,11vw,6rem);line-height:1;font-weight:800;color:var(--link)}
+.res{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr) auto;gap:12px;align-items:center;padding:10px 0;border-top:1px solid var(--line)}.res .bar{grid-column:auto;margin:0}
+.warn{background:var(--pale);border-radius:12px;padding:14px 16px;margin-top:16px}
+footer{background:var(--deep);color:#ffe9d8;font-size:.9rem}footer .in{padding-block:26px}footer p{max-width:80ch}footer p+p{margin-top:8px}
+@media(max-width:760px){.hero .in,.topics{grid-template-columns:minmax(0,1fr)}header .in{gap:0 12px}nav{order:3;width:calc(100% + 20px)}.res{grid-template-columns:minmax(0,1fr) auto}.res .bar{grid-row:2;grid-column:1/-1}}
+.back{display:inline-block;padding:10px 0;font-size:.93rem}
+.courses{margin-top:18px}.courses a{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 20px;text-decoration:none;color:var(--ink);border-top:1px solid var(--line);padding:22px 4px}
+.courses a:hover h3{color:var(--link)}.courses h3{font-size:1.25rem}.courses .n{font-weight:700;color:var(--link)}.courses .bar{grid-column:1/-1}
+.tabs{display:flex;overflow-x:auto;gap:4px;border-bottom:1px solid var(--line)}.tabs a{flex:none;padding:12px 12px;text-decoration:none;color:var(--ink)}.tabs a[aria-current]{color:var(--link);font-weight:700;box-shadow:inset 0 -3px var(--link)}
+.lesson{max-width:70ch}.lesson p{margin-top:14px}.lesson ul{margin:14px 0 0;padding-left:1.2em}.lesson li{margin-top:8px}
+@media(max-width:760px){header .in{gap:12px}}
+ol{padding-left:1.3em}ol>li{margin-top:26px}ol>li>p{margin-top:6px}.err{color:var(--no)}input[type=file]{margin-top:12px;max-width:100%}</style></head><body>
+<header><div class="in"><a class="home" href="./">Học tập đảng viên Thư Lâm</a></div></header>
+<main class="in" style="padding-block:36px 60px;max-width:860px"><h1>Soạn chuyên đề</h1><p style="margin-top:12px">Trang này đọc tệp Excel ngay trên máy của người soạn, không gửi tệp đi đâu. Người học chỉ thấy nội dung mới sau khi hai tệp ở bước 3 được đưa lên trang web.</p>
+<ol><li><h3>Lấy tệp Excel</h3><p>Chuyên đề mới thì tải mẫu trống. Muốn sửa chuyên đề đang có thì tải nội dung của chuyên đề đó.</p><div class="row"><button class="b" id="mau" type="button">Tải mẫu trống</button><span id="cu" style="display:contents"></span></div></li>
+<li><h3>Điền xong, chọn tệp Excel để kiểm tra</h3><input type="file" id="tep" accept=".xlsx"><div id="kt" role="status"></div></li>
+<li><h3>Tải hai tệp và đưa lên thư mục noi-dung của trang web</h3><p>Chép đè lên tệp cùng tên nếu có.</p><div class="row"><button class="b main" id="t1" type="button" disabled>Tải tệp chuyên đề</button><button class="b main" id="t2" type="button" disabled>Tải danh-muc.json</button></div></li></ol></main>
+<script src="xlsx.js"></script><script>
+{
+const $=s=>document.querySelector(s),COT={cau:['Mã câu (để trống nếu mới)','Chủ đề','Câu hỏi','Đáp án đúng','Đáp án sai 1','Đáp án sai 2','Đáp án sai 3','Giải thích','Nguồn','Đường dẫn nguồn'],bai:['Tên bài','Nội dung (mỗi ý một dòng, gạch đầu dòng bằng dấu -)','Nguồn','Đường dẫn nguồn'],so:['Con số','Ý nghĩa','Nguồn','Đường dẫn nguồn'],vb:['Tên tài liệu','Ngày','Nội dung','Đường dẫn']};
+const TT=[['Mã chuyên đề','id','chữ thường không dấu, nối bằng gạch ngang, ví dụ nghi-quyet-dai-hoi'],['Tên chuyên đề','ten','bắt buộc'],['Mô tả ngắn','mota',''],['Dành cho','doituong',''],['Cập nhật ngày','capnhat','ví dụ 05/01/2027'],['Lưu ý','luuy','không bắt buộc'],['Số câu thi thử','soThi','mặc định 20'],['Số phút thi','phutThi','mặc định 20'],['Số câu đạt','datThi','mặc định 80% số câu thi']];
+const s=v=>String(v??'').replace(/\r/g,'').trim(),tai=(ten,d)=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([d]));a.download=ten;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5e3)};
+function xuat(c,ten){const wb=XLSX.utils.book_new(),them=(n,r,w)=>{const x=XLSX.utils.aoa_to_sheet(r);x['!cols']=w.map(v=>({wch:v}));XLSX.utils.book_append_sheet(wb,x,n)};
+ them('Thông tin',[['Mục','Nội dung','Cách điền'],...TT.map(t=>[t[0],c[t[1]]??'',t[2]])],[20,60,60]);
+ them('Bài học',[COT.bai,...(c.bai||[]).map(b=>[b.ten,b.nd,b.n,b.l])],[30,90,30,40]);
+ them('Câu hỏi',[COT.cau,...(c.cau||[]).map(q=>[q.id,q.c,q.q,q.a[0],q.a[1],q.a[2],q.a[3],q.g,q.n,q.l])],[12,26,60,34,30,30,30,60,36,40]);
+ them('Con số',[COT.so,...(c.so||[]).map(b=>[b.so,b.nd,b.n,b.l])],[26,60,36,40]);them('Tài liệu',[COT.vb,...(c.vb||[]).map(b=>[b.ten,b.ngay,b.nd,b.l])],[40,20,60,50]);
+ tai(ten,XLSX.write(wb,{type:'array',bookType:'xlsx',compression:true}))}
+$('#mau').onclick=()=>xuat({bai:[{ten:'Ví dụ: Chủ đề 1',nd:'Câu mở đầu.\n- Ý thứ nhất\n- Ý thứ hai',n:'Tên văn bản',l:''}],cau:[{id:'',c:'Ví dụ: Chủ đề 1',q:'Câu hỏi ví dụ, hãy xóa dòng này?',a:['Đáp án đúng','Sai thứ nhất','Sai thứ hai','Sai thứ ba'],g:'Vì sao đáp án đúng.',n:'Tên văn bản, điều mấy',l:''}]},'mau-chuyen-de.xlsx');
+let DM=[],loiDM=true,kqua=null;
+const sanDM=fetch('noi-dung/danh-muc.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{DM=d;loiDM=false;d.forEach(c=>{const b=document.createElement('button');b.className='b';b.type='button';b.textContent='Tải: '+c.ten;b.onclick=async()=>{const r=await fetch('noi-dung/'+c.id+'.json',{cache:'no-cache'});xuat(await r.json(),c.id+'.xlsx')};$('#cu').append(b)})}).catch(()=>{});
+const ma=t=>{let h=5381;for(const k of t.toLowerCase().replace(/\s+/g,' '))h=(h*33^k.codePointAt(0))>>>0;return 'c'+h.toString(36)};
+$('#tep').onchange=async e=>{const f=e.target.files[0];if(!f)return;await sanDM;const loi=[],nhac=[];kqua=null;
+ try{const wb=XLSX.read(await f.arrayBuffer()),doc=n=>wb.Sheets[n]?XLSX.utils.sheet_to_json(wb.Sheets[n],{header:1,raw:false,defval:''}).slice(1):[];
+ if(!wb.Sheets['Thông tin'])throw Error('Không thấy trang tính "Thông tin". Hãy dùng đúng tệp mẫu.');
+ const c={},tt=doc('Thông tin');TT.forEach(t=>{const r=tt.find(r=>s(r[0])===t[0]);c[t[1]]=r?s(r[1]):''});for(const k of['soThi','phutThi','datThi']){const n=parseInt(c[k]);if(n>0)c[k]=n;else delete c[k]}
+ if(!/^[a-z0-9]+(-[a-z0-9]+)*$/.test(c.id)||c.id==='danh-muc'||c.id==='trang-chu')loi.push('Mã chuyên đề chỉ gồm chữ thường không dấu, số và gạch ngang.');if(!c.ten)loi.push('Chưa có tên chuyên đề.');
+ const lk=(u,noi)=>{u=s(u);if(u&&!/^https?:\/\//i.test(u))nhac.push(noi+': đường dẫn phải bắt đầu bằng https://');return u};
+ c.bai=doc('Bài học').map((r,i)=>({ten:s(r[0]),nd:s(r[1]),n:s(r[2]),l:lk(r[3],'Bài học dòng '+(i+2))})).filter(b=>b.ten||b.nd);c.bai.forEach(b=>{if(!b.ten||!b.nd)loi.push('Một bài học thiếu tên hoặc nội dung: '+(b.ten||b.nd.slice(0,40)))});
+ c.so=doc('Con số').map(r=>({so:s(r[0]),nd:s(r[1]),n:s(r[2]),l:s(r[3])})).filter(b=>b.so);c.vb=doc('Tài liệu').map(r=>({ten:s(r[0]),ngay:s(r[1]),nd:s(r[2]),l:s(r[3])})).filter(b=>b.ten);
+ const co=new Set();c.cau=[];doc('Câu hỏi').forEach((r,i)=>{const d='Câu hỏi dòng '+(i+2);if(!r.slice(1).some(x=>s(x)))return;const q=s(r[2]),a=[r[3],r[4],r[5],r[6]].map(s);if(!q)return loi.push(d+': thiếu câu hỏi.');if(!a[0])return loi.push(d+': thiếu đáp án đúng.');const ds=a.filter(Boolean);if(ds.length<2)return loi.push(d+': cần ít nhất một đáp án sai.');if(new Set(ds.map(x=>x.toLowerCase())).size<ds.length)loi.push(d+': có hai đáp án giống nhau.');if(!s(r[7]))nhac.push(d+': chưa có giải thích.');if(!s(r[8]))nhac.push(d+': chưa có nguồn.');const id=s(r[0])||ma(q);if(co.has(id))return loi.push(d+': trùng câu hoặc trùng mã câu "'+id+'".');co.add(id);c.cau.push({id,c:s(r[1])||'Câu hỏi',q,a:ds,g:s(r[7]),n:s(r[8]),l:lk(r[9],d)})});
+ if(!c.cau.length&&!c.bai.length)loi.push('Chưa có bài học hoặc câu hỏi nào.');if([...c.cau,...c.bai].some(x=>/^Ví dụ:/.test(x.c||x.ten)))loi.push('Còn dòng ví dụ của tệp mẫu, hãy xóa.');
+ if(loiDM)loi.push('Chưa đọc được danh mục hiện có. Hãy mở trang này từ trang web, không mở trực tiếp trên máy tính.');
+ kqua=c}catch(x){loi.push(x.message)}
+ const el=$('#kt');el.replaceChildren();const p=(t,k)=>{const n=document.createElement('p');n.textContent=t;if(k)n.className=k;n.style.marginTop='8px';el.append(n)};
+ if(loi.length){p('Cần sửa '+loi.length+' chỗ rồi chọn lại tệp:','err');loi.slice(0,30).forEach(t=>p(t,'err'));kqua=null}else p('Tệp hợp lệ: "'+kqua.ten+'", '+kqua.bai.length+' bài học, '+kqua.cau.length+' câu hỏi. '+(DM.some(d=>d.id===kqua.id)?'Sẽ thay nội dung chuyên đề đang có.':'Sẽ thêm chuyên đề mới.'));
+ if(nhac.length)p('Nên xem lại: '+nhac.slice(0,10).join(' ')+(nhac.length>10?' Và '+(nhac.length-10)+' chỗ khác.':''));
+ $('#t1').disabled=$('#t2').disabled=!kqua;$('#t1').textContent=kqua?'Tải '+kqua.id+'.json':'Tải tệp chuyên đề';e.target.value=''};
+$('#t1').onclick=()=>tai(kqua.id+'.json',JSON.stringify(kqua,null,1));
+$('#t2').onclick=()=>{const m={id:kqua.id,ten:kqua.ten,mota:kqua.mota,doituong:kqua.doituong,capnhat:kqua.capnhat,soCau:kqua.cau.length,soBai:kqua.bai.length},d=[...DM],i=d.findIndex(x=>x.id===m.id);if(i<0)d.unshift(m);else d[i]=m;tai('danh-muc.json',JSON.stringify(d,null,1))};
+}
+</script></body></html>

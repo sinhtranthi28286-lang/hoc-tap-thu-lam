@@ -1,3 +1,3 @@
-# Học tập đảng viên Thư Lâm
+# Đảng viên số Thư Lâm
 
 Trang học tập theo chuyên đề. Nội dung nằm trong thư mục `noi-dung`.

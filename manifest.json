@@ -1,10 +1,10 @@
 {
- "name": "Học tập đảng viên Thư Lâm",
- "short_name": "Học tập",
+ "name": "Đảng viên số Thư Lâm",
+ "short_name": "Đảng viên số",
  "start_url": "./",
  "display": "standalone",
  "background_color": "#6f0b10",
- "theme_color": "#6f0b10",
+ "theme_color": "#ffffff",
  "icons": [
   {
    "src": "icon-192.png",

@@ -2,31 +2,31 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap"><style>
 :root{color-scheme:light dark;
 --bg:light-dark(#fff,#1c0a0b);--ink:light-dark(#2a0f10,#fbeee4);--soft:light-dark(#6d4a48,#d3b3a8);
---red:#9d1519;--deep:#6f0b10;--gold:#ffd166;--pale:light-dark(#fff1cf,#351315);--line:light-dark(#ead5c6,#54282a);
+--tit:light-dark(#0b2f6b,#a9c8ff);--red:#9d1519;--deep:#6f0b10;--gold:#ffd166;--pale:light-dark(#fff1cf,#351315);--line:light-dark(#ead5c6,#54282a);
 --link:light-dark(#9d1519,#ffc94f);--ok:light-dark(#11663a,#8fe0b0);--okb:light-dark(#dff3e6,#12351f);--no:light-dark(#a3231c,#ffb0a5);--nob:light-dark(#fde6e2,#4a1716)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 html.to{font-size:19px}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.55 "Be Vietnam Pro","Segoe UI",Roboto,Arial,sans-serif;overflow-x:clip}
-h1,h2,h3,p{margin:0}h1{font-size:clamp(2rem,5vw,3.1rem);line-height:1.12;font-weight:800;text-wrap:balance}
+h1,h2,h3,p{margin:0}h1,h2,h3{color:var(--tit)}h1{font-size:clamp(2rem,5vw,3.1rem);line-height:1.12;font-weight:800;text-wrap:balance}
 h2{font-size:clamp(1.45rem,3vw,2rem);line-height:1.2;font-weight:800}h3{font-size:1.08rem;line-height:1.4;font-weight:700}
 button,input{font:inherit;color:inherit}button{cursor:pointer}a{color:var(--link)}
 :focus-visible{outline:3px solid var(--gold);outline-offset:2px;box-shadow:0 0 0 2px var(--deep)}
 .in{max-width:1120px;margin:auto;padding-inline:max(16px,4vw)}
-header{background:var(--deep);color:#fff}
+header{background:var(--bg);border-bottom:4px solid var(--red)}
 header .in{display:flex;align-items:center;gap:6px 16px;flex-wrap:wrap;padding-block:8px}
-header a.home{font-weight:800;color:#fff;text-decoration:none;padding-block:10px;margin-right:auto}
+header a.home{font-weight:800;font-size:1.15rem;color:var(--tit);text-decoration:none;padding-block:10px;margin-right:auto}
 nav{display:flex;overflow-x:auto;scrollbar-width:none;margin-inline:-10px}
 nav a{flex:none;color:#fff;text-decoration:none;padding:11px 10px;font-size:.93rem}nav a[aria-current]{color:var(--gold);font-weight:700;box-shadow:inset 0 -3px var(--gold)}
-#co{background:none;border:1px solid #fff8;border-radius:8px;min-height:44px;padding:0 12px;color:#fff;font-size:.93rem}
-.hero{background:linear-gradient(160deg,#a8181b,#7d0d12);color:#fff}
+#co{background:none;border:1px solid var(--tit);border-radius:8px;min-height:44px;padding:0 12px;color:var(--tit);font-size:.93rem}
+.hero{background:light-dark(#ffe2a0,#33191a)}
 .hero .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,56px);align-items:center;padding-block:clamp(28px,5vw,60px)}
-.hero .in>div:first-child p{margin-top:14px;max-width:46ch;color:#ffe9d8}
+.hero .in>div:first-child p{margin-top:14px;max-width:46ch}
 .row{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
 .b{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 20px;border-radius:10px;border:2px solid var(--link);background:none;color:var(--link);font-weight:700;text-decoration:none}
 .b.main{background:var(--red);border-color:var(--red);color:#fff}.b:disabled{opacity:.45;cursor:default}
-.hero .b{border-color:var(--gold);color:var(--gold)}.hero .b.main{background:var(--gold);color:#4c070a}
-.card{background:var(--bg);color:var(--ink);border-radius:18px;padding:clamp(18px,3vw,28px);box-shadow:0 18px 40px #3b030666}
+
+.card{background:var(--bg);color:var(--ink);border-radius:18px;padding:clamp(18px,3vw,28px);box-shadow:0 14px 34px #3b03062e}
 .small{font-size:.88rem;color:var(--soft)}
 section.pad{padding-block:clamp(30px,5vw,56px)}
 .card h3{margin-top:4px}
@@ -60,7 +60,7 @@ footer{background:var(--deep);color:#ffe9d8;font-size:.9rem}footer .in{padding-b
 .lesson{max-width:70ch}.lesson p{margin-top:14px}.lesson ul{margin:14px 0 0;padding-left:1.2em}.lesson li{margin-top:8px}
 @media(max-width:760px){header .in{gap:12px}}
 ol{padding-left:1.3em}ol>li{margin-top:26px}ol>li>p{margin-top:6px}.err{color:var(--no)}input[type=file]{margin-top:12px;max-width:100%}</style></head><body>
-<header><div class="in"><a class="home" href="./">Học tập đảng viên Thư Lâm</a></div></header>
+<header><div class="in"><a class="home" href="./">Đảng viên số Thư Lâm</a></div></header>
 <main class="in" style="padding-block:36px 60px;max-width:860px"><h1>Soạn chuyên đề</h1><p style="margin-top:12px">Trang này đọc tệp Excel ngay trên máy của người soạn, không gửi tệp đi đâu. Người học chỉ thấy nội dung mới sau khi hai tệp ở bước 3 được đưa lên trang web.</p>
 <ol><li><h3>Lấy tệp Excel</h3><p>Chuyên đề mới thì tải mẫu trống. Muốn sửa chuyên đề đang có thì tải nội dung của chuyên đề đó.</p><div class="row"><button class="b" id="mau" type="button">Tải mẫu trống</button><span id="cu" style="display:contents"></span></div></li>
 <li><h3>Điền xong, chọn tệp Excel để kiểm tra</h3><input type="file" id="tep" accept=".xlsx"><div id="kt" role="status"></div></li>

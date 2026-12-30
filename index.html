@@ -29,7 +29,11 @@ h2{font-size:clamp(1.45rem,3vw,2rem);line-height:1.2;font-weight:800}h3{font-siz
 button,input{font:inherit;color:inherit}button{cursor:pointer}a{color:var(--link)}
 :focus-visible{outline:3px solid var(--gold);outline-offset:2px;box-shadow:0 0 0 2px var(--deep)}
 .in{max-width:1120px;margin:auto;padding-inline:max(16px,4vw)}
-header{background:var(--red);border-bottom:4px solid var(--gold)}
+header{background:var(--red);border-bottom:4px solid var(--gold);position:relative;overflow:hidden}header .in{position:relative;z-index:1}
+/* Trống đồng chìm hai bên đầu trang */
+header::before,header::after{content:"";position:absolute;pointer-events:none;width:300px;height:300px;bottom:8px;background:url(trong-dong.svg) center/contain no-repeat;opacity:.3}
+header::before{left:max(20px,calc(50vw - 880px))}header::after{right:max(-60px,calc(50vw - 880px))}
+@media(max-width:1650px){header::before{display:none}}@media(max-width:760px){header::after{width:220px;height:220px;right:-90px;opacity:.18}}
 header .in{display:flex;align-items:center;gap:6px 16px;flex-wrap:wrap;padding-block:8px}
 header a.home{display:flex;align-items:center;gap:12px;color:#ffe27a;text-decoration:none;padding-block:6px;margin-right:auto;flex:1}
 .codang{flex:none;width:63px;height:42px;outline:1px solid #ffe27a}.cq{flex:none;display:grid;font-size:.95rem;line-height:1.45;text-align:center;color:#fff}.cq b{font-weight:800;color:#ffe27a}

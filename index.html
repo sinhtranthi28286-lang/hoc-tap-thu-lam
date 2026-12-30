@@ -9,7 +9,7 @@
 <meta name="description" content="Học theo chuyên đề, làm trắc nghiệm có giải thích và văn bản nguồn. Mở là học, không cần đăng nhập.">
 <meta property="og:title" content="HỌC TẬP SỐ ĐẢNG VIÊN THƯ LÂM">
 <meta property="og:description" content="Học theo chuyên đề, làm trắc nghiệm có giải thích. Mở là học, không cần đăng nhập.">
-<meta name="theme-color" content="#9d1519">
+<meta name="theme-color" content="#c8161d">
 <link rel="icon" href="icon-192.png">
 <link rel="apple-touch-icon" href="icon-192.png">
 <link rel="manifest" href="manifest.json">
@@ -18,8 +18,8 @@
 <style>
 :root{color-scheme:light dark;
 --bg:light-dark(#fff,#1c0a0b);--ink:light-dark(#2a0f10,#fbeee4);--soft:light-dark(#6d4a48,#d3b3a8);
---tit:light-dark(#0b2f6b,#a9c8ff);--red:#9d1519;--deep:#6f0b10;--gold:#ffd166;--pale:light-dark(#fff1cf,#351315);--line:light-dark(#ead5c6,#54282a);
---link:light-dark(#9d1519,#ffc94f);--ok:light-dark(#11663a,#8fe0b0);--okb:light-dark(#dff3e6,#12351f);--no:light-dark(#a3231c,#ffb0a5);--nob:light-dark(#fde6e2,#4a1716)}
+--tit:light-dark(#0b2f6b,#a9c8ff);--red:#c8161d;--deep:#a30f15;--gold:#ffd166;--pale:light-dark(#fff1cf,#351315);--line:light-dark(#ead5c6,#54282a);
+--link:light-dark(#b8141b,#ffc94f);--ok:light-dark(#11663a,#8fe0b0);--okb:light-dark(#dff3e6,#12351f);--no:light-dark(#a3231c,#ffb0a5);--nob:light-dark(#fde6e2,#4a1716)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 html.to{font-size:19px}
 *{box-sizing:border-box;min-width:0}
@@ -31,7 +31,7 @@ button,input{font:inherit;color:inherit}button{cursor:pointer}a{color:var(--link
 .in{max-width:1120px;margin:auto;padding-inline:max(16px,4vw)}
 header{background:var(--red);border-bottom:4px solid var(--gold)}
 header .in{display:flex;align-items:center;gap:6px 16px;flex-wrap:wrap;padding-block:8px}
-header a.home{font-weight:800;font-size:1.15rem;color:var(--gold);text-decoration:none;padding-block:10px;margin-right:auto}
+header a.home{font-weight:800;font-size:1.2rem;color:#ffe27a;text-decoration:none;padding-block:10px;margin-right:auto}
 nav{display:flex;overflow-x:auto;scrollbar-width:none;margin-inline:-10px}
 nav a{flex:none;color:#fff;text-decoration:none;padding:11px 10px;font-size:.93rem}nav a[aria-current]{color:var(--gold);font-weight:700;box-shadow:inset 0 -3px var(--gold)}
 #co{background:none;border:1px solid var(--gold);border-radius:8px;min-height:44px;padding:0 12px;color:#fff;font-size:.93rem}#co:hover{background:var(--deep)}
@@ -67,7 +67,7 @@ input[type=search]{width:100%;min-height:50px;border:2px solid var(--line);borde
 .score{font-size:clamp(3.4rem,11vw,6rem);line-height:1;font-weight:800;color:var(--link)}
 .res{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr) auto;gap:12px;align-items:center;padding:10px 0;border-top:1px solid var(--line)}.res .bar{grid-column:auto;margin:0}
 .warn{background:var(--pale);border-radius:12px;padding:14px 16px;margin-top:16px}
-footer{background:var(--deep);color:#ffe9d8;font-size:.9rem}footer .in{padding-block:26px}footer p{max-width:80ch}footer p+p{margin-top:8px}
+footer{background:var(--red);color:#ffe9d8;font-size:.9rem}footer .in{padding-block:26px}footer p{max-width:80ch}footer p+p{margin-top:8px}
 @media(max-width:760px){.hero .in,.topics{grid-template-columns:minmax(0,1fr)}header .in{gap:0 12px;flex-wrap:nowrap}header a.home{text-wrap:balance;font-size:1rem;line-height:1.5}#co{flex:none}nav{order:3;width:calc(100% + 20px)}.res{grid-template-columns:minmax(0,1fr) auto}.res .bar{grid-row:2;grid-column:1/-1}}
 .back{display:inline-block;padding:10px 0;font-size:.93rem}
 .courses{margin-top:18px}.courses a{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 20px;text-decoration:none;color:var(--ink);border-top:1px solid var(--line);padding:22px 4px}
@@ -81,7 +81,7 @@ footer{background:var(--deep);color:#ffe9d8;font-size:.9rem}footer .in{padding-b
 <header><div class="in"><a class="home" href="#trang-chu">HỌC&nbsp;TẬP&nbsp;SỐ ĐẢNG&nbsp;VIÊN&nbsp;THƯ&nbsp;LÂM</a><button id="co" type="button" aria-pressed="false">Chữ to</button></div></header>
 <main id="app"><section class="pad"><div class="in"><p>Đang tải nội dung.</p></div></section></main>
 <footer><div class="in"><p id="bt" hidden></p>
-<!--web--><p><a href="ap-phich.html" style="color:#ffd166">Áp phích và mã QR</a></p><!--/web-->
+<!--web--><p><a href="ap-phich.html" style="color:#ffe27a">Áp phích và mã QR</a></p><!--/web-->
 <p>© Bản quyền thuộc Ban Xây dựng Đảng xã Thư Lâm</p>
 </div></footer>
 <script>
